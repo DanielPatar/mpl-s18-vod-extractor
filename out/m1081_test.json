@@ -1,0 +1,349 @@
+{
+  "schema": "vod_extraction/4",
+  "game_id": "mpl-id-s18-m1081-g1",
+  "result": "quarantined",
+  "quarantine_reasons": [
+    "heroes_distinct",
+    "matches_source_heroes",
+    "turn_structure_consistent"
+  ],
+  "verification": {
+    "status": "machine_extracted_unreviewed",
+    "verified_by_vod": false,
+    "human_reviewed": false
+  },
+  "provenance": {
+    "method": "slot_position_ocr_label",
+    "extractor_version": "0.4.0",
+    "vod_id": "UbwjOpgXkLM",
+    "source_kind": "yt_dlp_stream",
+    "stream_height": 720,
+    "stream_bitrate_bps": 1628346,
+    "left_is": "blue",
+    "vocabulary_size": 96,
+    "order_uses_slot_position": true,
+    "order_uses_first_seen_time": false,
+    "order_uses_source_lane_order": false,
+    "time_used_for": "turn-structure consistency check only (quarantine, never ordering)"
+  },
+  "events": null,
+  "checks": {
+    "draft_found": true,
+    "layout_validated": true,
+    "all_slots_confirmed": true,
+    "heroes_distinct": false,
+    "matches_source_heroes": false,
+    "ocr_confident": true,
+    "chronology_not_collapsed": true,
+    "not_lane_order_artifact": true,
+    "turn_structure_consistent": false
+  },
+  "issues": [
+    {
+      "code": "slot_changed_after_lock",
+      "position": "A2",
+      "level": "info",
+      "kept": "aulus",
+      "later_read": [
+        "saber"
+      ],
+      "detail": "identity frozen at lock; later change ignored (post-draft swap or re-layout)"
+    },
+    {
+      "code": "slot_changed_after_lock",
+      "position": "A3",
+      "level": "info",
+      "kept": "obsidia",
+      "later_read": [
+        "vexana"
+      ],
+      "detail": "identity frozen at lock; later change ignored (post-draft swap or re-layout)"
+    },
+    {
+      "code": "slot_changed_after_lock",
+      "position": "A4",
+      "level": "info",
+      "kept": "vexana",
+      "later_read": [
+        "saber"
+      ],
+      "detail": "identity frozen at lock; later change ignored (post-draft swap or re-layout)"
+    },
+    {
+      "code": "slot_changed_after_lock",
+      "position": "A5",
+      "level": "info",
+      "kept": "saber",
+      "later_read": [
+        "obsidia"
+      ],
+      "detail": "identity frozen at lock; later change ignored (post-draft swap or re-layout)"
+    },
+    {
+      "code": "duplicate_hero",
+      "hero": "aulus",
+      "positions": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "code": "duplicate_hero",
+      "hero": "harley",
+      "positions": [
+        "B2",
+        "B3"
+      ]
+    },
+    {
+      "code": "source_hero_not_extracted",
+      "hero": "minotaur",
+      "side": "blue"
+    },
+    {
+      "code": "source_hero_not_extracted",
+      "hero": "gloo",
+      "side": "red"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "A1"
+      ],
+      "later_turn": [
+        "B1",
+        "B2"
+      ],
+      "detail": "later turn locked 283.0s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "A1"
+      ],
+      "later_turn": [
+        "A2",
+        "A3"
+      ],
+      "detail": "later turn locked 244.5s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "A1"
+      ],
+      "later_turn": [
+        "B3",
+        "B4"
+      ],
+      "detail": "later turn locked 226.0s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "A1"
+      ],
+      "later_turn": [
+        "A4",
+        "A5"
+      ],
+      "detail": "later turn locked 45.5s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "B1",
+        "B2"
+      ],
+      "later_turn": [
+        "A2",
+        "A3"
+      ],
+      "detail": "later turn locked 249.5s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "B1",
+        "B2"
+      ],
+      "later_turn": [
+        "B3",
+        "B4"
+      ],
+      "detail": "later turn locked 231.0s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "B1",
+        "B2"
+      ],
+      "later_turn": [
+        "A4",
+        "A5"
+      ],
+      "detail": "later turn locked 50.5s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "B1",
+        "B2"
+      ],
+      "later_turn": [
+        "B5"
+      ],
+      "detail": "later turn locked 4.0s before the earlier turn finished; slot order may not be pick order on this layout"
+    },
+    {
+      "code": "slot_order_inconsistent_with_turn_structure",
+      "earlier_turn": [
+        "B3",
+        "B4"
+      ],
+      "later_turn": [
+        "A4",
+        "A5"
+      ],
+      "detail": "later turn locked 4.5s before the earlier turn finished; slot order may not be pick order on this layout"
+    }
+  ],
+  "diagnostics": {
+    "draft_search": {
+      "mode": "explicit_start",
+      "found_at_s": 45.0
+    },
+    "scan_window_s": [
+      45.0,
+      400.0
+    ],
+    "stop_reason": "all_confirmed",
+    "frames_scanned": 626,
+    "sampling_fps": 2.0,
+    "frames_with_valid_geometry": {
+      "left": 459,
+      "right": 456
+    },
+    "labels_not_assigned_to_a_slot": {
+      "off_slot_edge": 152
+    },
+    "slots": [
+      {
+        "position": "A1",
+        "status": "confirmed",
+        "hero": "aulus",
+        "n_reads": 19,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B1",
+        "status": "confirmed",
+        "hero": "selena",
+        "n_reads": 415,
+        "mean_score": 1.0,
+        "min_margin": 0.455,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B2",
+        "status": "confirmed",
+        "hero": "harley",
+        "n_reads": 9,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "A2",
+        "status": "confirmed",
+        "hero": "aulus",
+        "n_reads": 326,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [
+          "saber"
+        ],
+        "heroes_seen": null
+      },
+      {
+        "position": "A3",
+        "status": "confirmed",
+        "hero": "obsidia",
+        "n_reads": 337,
+        "mean_score": 1.0,
+        "min_margin": 0.455,
+        "changed_after_lock": [
+          "vexana"
+        ],
+        "heroes_seen": null
+      },
+      {
+        "position": "B3",
+        "status": "confirmed",
+        "hero": "harley",
+        "n_reads": 251,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B4",
+        "status": "confirmed",
+        "hero": "barats",
+        "n_reads": 16,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "A4",
+        "status": "confirmed",
+        "hero": "vexana",
+        "n_reads": 99,
+        "mean_score": 1.0,
+        "min_margin": 0.467,
+        "changed_after_lock": [
+          "saber"
+        ],
+        "heroes_seen": null
+      },
+      {
+        "position": "A5",
+        "status": "confirmed",
+        "hero": "saber",
+        "n_reads": 64,
+        "mean_score": 1.0,
+        "min_margin": 0.5,
+        "changed_after_lock": [
+          "obsidia"
+        ],
+        "heroes_seen": null
+      },
+      {
+        "position": "B5",
+        "status": "confirmed",
+        "hero": "karrie",
+        "n_reads": 12,
+        "mean_score": 1.0,
+        "min_margin": 0.455,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      }
+    ]
+  },
+  "notes": [
+    "Machine output. Confirm in vod-annotator before promoting to verified_by_vod."
+  ],
+  "storage": {
+    "video_or_frame_files_written": 0,
+    "persistent_bytes": 8522
+  }
+}

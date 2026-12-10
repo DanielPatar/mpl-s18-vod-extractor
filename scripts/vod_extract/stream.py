@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import json
 import subprocess
+import sys
 
 import numpy as np
 
@@ -71,8 +72,9 @@ def resolve_stream_url(video_url: str, min_height: int = 720, max_height: int = 
     h = max(max_height, 1080)
     fmt = (f"bv*[height<={max_height}][height>={min_height}]"
            f"/bv*[height<=?{h}][height>={min_height}]/b[height<=?{h}][height>={min_height}]")
-    r = run(["yt-dlp", "-g", "--no-playlist", "-f", fmt, video_url],
-            capture_output=True, text=True, timeout=120)
+    r = run([sys.executable, "-m", "yt_dlp", "-g",
+         "--no-playlist", "-f", fmt, video_url],
+        capture_output=True, text=True, timeout=120)
     lines = [x for x in (r.stdout or "").splitlines() if x.startswith("http")]
     if r.returncode != 0 or not lines:
         raise StreamError(f"yt-dlp gave no stream URL (>= {min_height}p): {(r.stderr or '').strip()[-300:]}")

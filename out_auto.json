@@ -1,0 +1,252 @@
+{
+  "schema": "vod_extraction/4",
+  "game_id": "mpl-id-s18-m1113-g4",
+  "result": "quarantined",
+  "quarantine_reasons": [
+    "all_slots_confirmed",
+    "heroes_distinct",
+    "matches_source_heroes",
+    "ocr_confident",
+    "chronology_not_collapsed",
+    "not_lane_order_artifact",
+    "turn_structure_consistent",
+    "draft_layout_lost_before_complete"
+  ],
+  "verification": {
+    "status": "machine_extracted_unreviewed",
+    "verified_by_vod": false,
+    "human_reviewed": false
+  },
+  "provenance": {
+    "method": "slot_position_ocr_label",
+    "extractor_version": "0.4.0",
+    "vod_id": "SVad0ErQeGI",
+    "source_kind": "yt_dlp_stream",
+    "stream_height": 720,
+    "stream_bitrate_bps": 1631643,
+    "left_is": "blue",
+    "vocabulary_size": 96,
+    "order_uses_slot_position": true,
+    "order_uses_first_seen_time": false,
+    "order_uses_source_lane_order": false,
+    "time_used_for": "turn-structure consistency check only (quarantine, never ordering)"
+  },
+  "events": null,
+  "checks": {
+    "draft_found": true,
+    "layout_validated": true,
+    "all_slots_confirmed": false,
+    "heroes_distinct": false,
+    "matches_source_heroes": false,
+    "ocr_confident": false,
+    "chronology_not_collapsed": false,
+    "not_lane_order_artifact": false,
+    "turn_structure_consistent": false
+  },
+  "issues": [
+    {
+      "code": "draft_layout_lost_before_complete",
+      "detail": "the draft bar was gone for 25s before all ten slots were confirmed"
+    },
+    {
+      "code": "slot_empty",
+      "position": "B4",
+      "strip": "right",
+      "strip_index": 2,
+      "detail": {
+        "n_reads": 0,
+        "n_unreadable": 0,
+        "heroes_seen": {}
+      }
+    },
+    {
+      "code": "slot_empty",
+      "position": "A4",
+      "strip": "left",
+      "strip_index": 4,
+      "detail": {
+        "n_reads": 0,
+        "n_unreadable": 0,
+        "heroes_seen": {}
+      }
+    },
+    {
+      "code": "slot_empty",
+      "position": "A5",
+      "strip": "left",
+      "strip_index": 5,
+      "detail": {
+        "n_reads": 0,
+        "n_unreadable": 0,
+        "heroes_seen": {}
+      }
+    },
+    {
+      "code": "slot_empty",
+      "position": "B5",
+      "strip": "right",
+      "strip_index": 1,
+      "detail": {
+        "n_reads": 0,
+        "n_unreadable": 0,
+        "heroes_seen": {}
+      }
+    }
+  ],
+  "diagnostics": {
+    "draft_search": {
+      "mode": "auto",
+      "range_s": [
+        0.0,
+        1200.0
+      ],
+      "step_s": 15.0,
+      "found_at_s": 30.0,
+      "probes": [
+        [
+          0.0,
+          false
+        ],
+        [
+          15.0,
+          false
+        ],
+        [
+          30.0,
+          true
+        ],
+        [
+          32.0,
+          true
+        ],
+        [
+          34.0,
+          false
+        ]
+      ]
+    },
+    "scan_window_s": [
+      15.0,
+      915.0
+    ],
+    "stop_reason": "layout_lost",
+    "frames_scanned": 435,
+    "sampling_fps": 2.0,
+    "frames_with_valid_geometry": {
+      "left": 370,
+      "right": 370
+    },
+    "labels_not_assigned_to_a_slot": {
+      "off_slot_edge": 57
+    },
+    "slots": [
+      {
+        "position": "A1",
+        "status": "confirmed",
+        "hero": "masha",
+        "n_reads": 148,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B1",
+        "status": "confirmed",
+        "hero": "freya",
+        "n_reads": 139,
+        "mean_score": 1.0,
+        "min_margin": 0.455,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B2",
+        "status": "confirmed",
+        "hero": "zhuxin",
+        "n_reads": 132,
+        "mean_score": 1.0,
+        "min_margin": 0.5,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "A2",
+        "status": "confirmed",
+        "hero": "marcel",
+        "n_reads": 44,
+        "mean_score": 1.0,
+        "min_margin": 0.429,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "A3",
+        "status": "confirmed",
+        "hero": "kimmy",
+        "n_reads": 46,
+        "mean_score": 1.0,
+        "min_margin": 0.556,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B3",
+        "status": "confirmed",
+        "hero": "hirara",
+        "n_reads": 24,
+        "mean_score": 1.0,
+        "min_margin": 0.333,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B4",
+        "status": "empty",
+        "hero": null,
+        "n_reads": 0,
+        "mean_score": null,
+        "min_margin": null,
+        "changed_after_lock": null,
+        "heroes_seen": {}
+      },
+      {
+        "position": "A4",
+        "status": "empty",
+        "hero": null,
+        "n_reads": 0,
+        "mean_score": null,
+        "min_margin": null,
+        "changed_after_lock": null,
+        "heroes_seen": {}
+      },
+      {
+        "position": "A5",
+        "status": "empty",
+        "hero": null,
+        "n_reads": 0,
+        "mean_score": null,
+        "min_margin": null,
+        "changed_after_lock": null,
+        "heroes_seen": {}
+      },
+      {
+        "position": "B5",
+        "status": "empty",
+        "hero": null,
+        "n_reads": 0,
+        "mean_score": null,
+        "min_margin": null,
+        "changed_after_lock": null,
+        "heroes_seen": {}
+      }
+    ]
+  },
+  "notes": [
+    "Machine output. Confirm in vod-annotator before promoting to verified_by_vod."
+  ],
+  "storage": {
+    "video_or_frame_files_written": 0,
+    "persistent_bytes": 5589
+  }
+}

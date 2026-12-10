@@ -1,0 +1,389 @@
+{
+  "schema": "vod_extraction/4",
+  "game_id": "mpl-id-s18-m1044-g2",
+  "result": "quarantined",
+  "quarantine_reasons": [
+    "draft_found",
+    "draft_not_found"
+  ],
+  "verification": {
+    "status": "machine_extracted_unreviewed",
+    "verified_by_vod": false,
+    "human_reviewed": false
+  },
+  "provenance": {
+    "method": "slot_position_ocr_label",
+    "extractor_version": "0.4.0",
+    "vod_id": "cOtKe2Akums",
+    "source_kind": "yt_dlp_stream",
+    "stream_height": 720,
+    "stream_bitrate_bps": 1661490,
+    "left_is": "blue",
+    "vocabulary_size": 96,
+    "order_uses_slot_position": true,
+    "order_uses_first_seen_time": false,
+    "order_uses_source_lane_order": false,
+    "time_used_for": "turn-structure consistency check only (quarantine, never ordering)"
+  },
+  "events": null,
+  "checks": {
+    "draft_found": false
+  },
+  "issues": [
+    {
+      "code": "draft_not_found",
+      "detail": "no frame with a valid draft-bar layout between [0.0, 1200.0] s (step 15.0 s); wrong VOD/window, different layout, or stream below 720p"
+    }
+  ],
+  "diagnostics": {
+    "draft_search": {
+      "mode": "auto",
+      "range_s": [
+        0.0,
+        1200.0
+      ],
+      "step_s": 15.0,
+      "found_at_s": null,
+      "probes": [
+        [
+          0.0,
+          false
+        ],
+        [
+          15.0,
+          false
+        ],
+        [
+          30.0,
+          false
+        ],
+        [
+          45.0,
+          false
+        ],
+        [
+          60.0,
+          false
+        ],
+        [
+          75.0,
+          false
+        ],
+        [
+          90.0,
+          false
+        ],
+        [
+          105.0,
+          false
+        ],
+        [
+          120.0,
+          false
+        ],
+        [
+          135.0,
+          false
+        ],
+        [
+          150.0,
+          false
+        ],
+        [
+          165.0,
+          false
+        ],
+        [
+          180.0,
+          false
+        ],
+        [
+          195.0,
+          false
+        ],
+        [
+          210.0,
+          false
+        ],
+        [
+          225.0,
+          false
+        ],
+        [
+          240.0,
+          false
+        ],
+        [
+          255.0,
+          false
+        ],
+        [
+          270.0,
+          false
+        ],
+        [
+          285.0,
+          false
+        ],
+        [
+          300.0,
+          false
+        ],
+        [
+          315.0,
+          false
+        ],
+        [
+          330.0,
+          false
+        ],
+        [
+          345.0,
+          false
+        ],
+        [
+          360.0,
+          false
+        ],
+        [
+          375.0,
+          false
+        ],
+        [
+          390.0,
+          false
+        ],
+        [
+          405.0,
+          false
+        ],
+        [
+          420.0,
+          false
+        ],
+        [
+          435.0,
+          false
+        ],
+        [
+          450.0,
+          false
+        ],
+        [
+          465.0,
+          false
+        ],
+        [
+          480.0,
+          false
+        ],
+        [
+          495.0,
+          false
+        ],
+        [
+          510.0,
+          false
+        ],
+        [
+          525.0,
+          false
+        ],
+        [
+          540.0,
+          false
+        ],
+        [
+          555.0,
+          false
+        ],
+        [
+          570.0,
+          false
+        ],
+        [
+          585.0,
+          false
+        ],
+        [
+          600.0,
+          false
+        ],
+        [
+          615.0,
+          false
+        ],
+        [
+          630.0,
+          false
+        ],
+        [
+          645.0,
+          false
+        ],
+        [
+          660.0,
+          false
+        ],
+        [
+          675.0,
+          false
+        ],
+        [
+          690.0,
+          false
+        ],
+        [
+          705.0,
+          false
+        ],
+        [
+          720.0,
+          false
+        ],
+        [
+          735.0,
+          false
+        ],
+        [
+          750.0,
+          false
+        ],
+        [
+          765.0,
+          false
+        ],
+        [
+          780.0,
+          false
+        ],
+        [
+          795.0,
+          false
+        ],
+        [
+          810.0,
+          false
+        ],
+        [
+          825.0,
+          false
+        ],
+        [
+          840.0,
+          false
+        ],
+        [
+          855.0,
+          false
+        ],
+        [
+          870.0,
+          false
+        ],
+        [
+          885.0,
+          false
+        ],
+        [
+          900.0,
+          false
+        ],
+        [
+          915.0,
+          false
+        ],
+        [
+          930.0,
+          false
+        ],
+        [
+          945.0,
+          false
+        ],
+        [
+          960.0,
+          false
+        ],
+        [
+          975.0,
+          false
+        ],
+        [
+          990.0,
+          false
+        ],
+        [
+          1005.0,
+          false
+        ],
+        [
+          1020.0,
+          false
+        ],
+        [
+          1035.0,
+          false
+        ],
+        [
+          1050.0,
+          false
+        ],
+        [
+          1065.0,
+          false
+        ],
+        [
+          1080.0,
+          false
+        ],
+        [
+          1095.0,
+          false
+        ],
+        [
+          1110.0,
+          false
+        ],
+        [
+          1125.0,
+          false
+        ],
+        [
+          1140.0,
+          false
+        ],
+        [
+          1155.0,
+          false
+        ],
+        [
+          1170.0,
+          false
+        ],
+        [
+          1185.0,
+          false
+        ],
+        [
+          1200.0,
+          false
+        ]
+      ]
+    },
+    "scan_window_s": null,
+    "stop_reason": "draft_not_found",
+    "frames_scanned": 0,
+    "sampling_fps": 2.0,
+    "frames_with_valid_geometry": {},
+    "labels_not_assigned_to_a_slot": {},
+    "slots": []
+  },
+  "notes": [
+    "Machine output. Confirm in vod-annotator before promoting to verified_by_vod."
+  ],
+  "storage": {
+    "video_or_frame_files_written": 0,
+    "persistent_bytes": 5959
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "schema": "vod_extraction/4",
+  "game_id": "mpl-id-s18-m1113-g4",
+  "result": "extracted",
+  "quarantine_reasons": [],
+  "verification": {
+    "status": "machine_extracted_unreviewed",
+    "verified_by_vod": false,
+    "human_reviewed": false
+  },
+  "provenance": {
+    "method": "slot_position_ocr_label",
+    "extractor_version": "0.4.0",
+    "vod_id": "SVad0ErQeGI",
+    "source_kind": "yt_dlp_stream",
+    "stream_height": 720,
+    "stream_bitrate_bps": 1631643,
+    "left_is": "blue",
+    "vocabulary_size": 96,
+    "order_uses_slot_position": true,
+    "order_uses_first_seen_time": false,
+    "order_uses_source_lane_order": false,
+    "time_used_for": "turn-structure consistency check only (quarantine, never ordering)"
+  },
+  "events": [
+    {
+      "seq": 1,
+      "side": "blue",
+      "team": "Natus Vincere",
+      "action": "pick",
+      "phase": "pick_1",
+      "side_index": 1,
+      "position": "A1",
+      "hero_id": 88,
+      "hero": "Masha",
+      "slot": {
+        "panel": "left",
+        "slot_from_outer": 1,
+        "slot_from_left": 1
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 2,
+      "side": "red",
+      "team": "Team Liquid ID",
+      "action": "pick",
+      "phase": "pick_1",
+      "side_index": 1,
+      "position": "B1",
+      "hero_id": 22,
+      "hero": "Freya",
+      "slot": {
+        "panel": "right",
+        "slot_from_outer": 1,
+        "slot_from_left": 5
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 3,
+      "side": "red",
+      "team": "Team Liquid ID",
+      "action": "pick",
+      "phase": "pick_1",
+      "side_index": 2,
+      "position": "B2",
+      "hero_id": 125,
+      "hero": "Zhuxin",
+      "slot": {
+        "panel": "right",
+        "slot_from_outer": 2,
+        "slot_from_left": 4
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 4,
+      "side": "blue",
+      "team": "Natus Vincere",
+      "action": "pick",
+      "phase": "pick_1",
+      "side_index": 2,
+      "position": "A2",
+      "hero_id": 132,
+      "hero": "Marcel",
+      "slot": {
+        "panel": "left",
+        "slot_from_outer": 2,
+        "slot_from_left": 2
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 5,
+      "side": "blue",
+      "team": "Natus Vincere",
+      "action": "pick",
+      "phase": "pick_1",
+      "side_index": 3,
+      "position": "A3",
+      "hero_id": 71,
+      "hero": "Kimmy",
+      "slot": {
+        "panel": "left",
+        "slot_from_outer": 3,
+        "slot_from_left": 3
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 6,
+      "side": "red",
+      "team": "Team Liquid ID",
+      "action": "pick",
+      "phase": "pick_1",
+      "side_index": 3,
+      "position": "B3",
+      "hero_id": 133,
+      "hero": "Hirara",
+      "slot": {
+        "panel": "right",
+        "slot_from_outer": 3,
+        "slot_from_left": 3
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 7,
+      "side": "red",
+      "team": "Team Liquid ID",
+      "action": "pick",
+      "phase": "pick_2",
+      "side_index": 4,
+      "position": "B4",
+      "hero_id": 93,
+      "hero": "Atlas",
+      "slot": {
+        "panel": "right",
+        "slot_from_outer": 4,
+        "slot_from_left": 2
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 8,
+      "side": "blue",
+      "team": "Natus Vincere",
+      "action": "pick",
+      "phase": "pick_2",
+      "side_index": 4,
+      "position": "A4",
+      "hero_id": 126,
+      "hero": "Suyou",
+      "slot": {
+        "panel": "left",
+        "slot_from_outer": 4,
+        "slot_from_left": 4
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 9,
+      "side": "blue",
+      "team": "Natus Vincere",
+      "action": "pick",
+      "phase": "pick_2",
+      "side_index": 5,
+      "position": "A5",
+      "hero_id": 12,
+      "hero": "Bruno",
+      "slot": {
+        "panel": "left",
+        "slot_from_outer": 5,
+        "slot_from_left": 5
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    },
+    {
+      "seq": 10,
+      "side": "red",
+      "team": "Team Liquid ID",
+      "action": "pick",
+      "phase": "pick_2",
+      "side_index": 5,
+      "position": "B5",
+      "hero_id": 65,
+      "hero": "Claude",
+      "slot": {
+        "panel": "right",
+        "slot_from_outer": 5,
+        "slot_from_left": 1
+      },
+      "order_status": "machine_extracted_unreviewed",
+      "origin": "vod_slot_position_extraction"
+    }
+  ],
+  "checks": {
+    "draft_found": true,
+    "layout_validated": true,
+    "all_slots_confirmed": true,
+    "heroes_distinct": true,
+    "matches_source_heroes": true,
+    "ocr_confident": true,
+    "chronology_not_collapsed": true,
+    "not_lane_order_artifact": true,
+    "turn_structure_consistent": true
+  },
+  "issues": [
+    {
+      "code": "slot_changed_after_lock",
+      "position": "A2",
+      "level": "info",
+      "kept": "marcel",
+      "later_read": [
+        "suyou"
+      ],
+      "detail": "identity frozen at lock; later change ignored (post-draft swap or re-layout)"
+    },
+    {
+      "code": "slot_changed_after_lock",
+      "position": "A4",
+      "level": "info",
+      "kept": "suyou",
+      "later_read": [
+        "marcel"
+      ],
+      "detail": "identity frozen at lock; later change ignored (post-draft swap or re-layout)"
+    }
+  ],
+  "diagnostics": {
+    "draft_search": {
+      "mode": "explicit_start",
+      "found_at_s": 300.0
+    },
+    "scan_window_s": [
+      300.0,
+      410.0
+    ],
+    "stop_reason": "all_confirmed",
+    "frames_scanned": 187,
+    "sampling_fps": 2.0,
+    "frames_with_valid_geometry": {
+      "left": 187,
+      "right": 187
+    },
+    "labels_not_assigned_to_a_slot": {
+      "off_slot_edge": 108
+    },
+    "slots": [
+      {
+        "position": "A1",
+        "status": "confirmed",
+        "hero": "masha",
+        "n_reads": 187,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B1",
+        "status": "confirmed",
+        "hero": "freya",
+        "n_reads": 181,
+        "mean_score": 0.8,
+        "min_margin": 0.255,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B2",
+        "status": "confirmed",
+        "hero": "zhuxin",
+        "n_reads": 187,
+        "mean_score": 1.0,
+        "min_margin": 0.5,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "A2",
+        "status": "confirmed",
+        "hero": "marcel",
+        "n_reads": 186,
+        "mean_score": 1.0,
+        "min_margin": 0.429,
+        "changed_after_lock": [
+          "suyou"
+        ],
+        "heroes_seen": null
+      },
+      {
+        "position": "A3",
+        "status": "confirmed",
+        "hero": "kimmy",
+        "n_reads": 176,
+        "mean_score": 1.0,
+        "min_margin": 0.556,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B3",
+        "status": "confirmed",
+        "hero": "hirara",
+        "n_reads": 181,
+        "mean_score": 1.0,
+        "min_margin": 0.333,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B4",
+        "status": "confirmed",
+        "hero": "atlas",
+        "n_reads": 187,
+        "mean_score": 1.0,
+        "min_margin": 0.385,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "A4",
+        "status": "confirmed",
+        "hero": "suyou",
+        "n_reads": 99,
+        "mean_score": 1.0,
+        "min_margin": 0.556,
+        "changed_after_lock": [
+          "marcel"
+        ],
+        "heroes_seen": null
+      },
+      {
+        "position": "A5",
+        "status": "confirmed",
+        "hero": "bruno",
+        "n_reads": 117,
+        "mean_score": 1.0,
+        "min_margin": 0.4,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      },
+      {
+        "position": "B5",
+        "status": "confirmed",
+        "hero": "claude",
+        "n_reads": 9,
+        "mean_score": 1.0,
+        "min_margin": 0.571,
+        "changed_after_lock": [],
+        "heroes_seen": null
+      }
+    ]
+  },
+  "notes": [
+    "Machine output. Confirm in vod-annotator before promoting to verified_by_vod."
+  ],
+  "storage": {
+    "video_or_frame_files_written": 0,
+    "persistent_bytes": 650094
+  }
+}

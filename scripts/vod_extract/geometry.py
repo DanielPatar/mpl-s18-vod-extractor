@@ -63,6 +63,22 @@ def name_centers(canon: np.ndarray, x0: int, x1: int) -> list[float]:
     return sorted(out)
 
 
+NAME_DARK_THR = 110            # dark text on a light plate: max(B,G,R) below this
+
+
+def name_centers_dark(canon: np.ndarray, x0: int, x1: int) -> list[float]:
+    """Fallback for layouts with white plates and dark text (the white-text mask
+    merges all plates into one blob there), so look at the dark text instead."""
+    roi = canon[NAME_ROWS[0]:NAME_ROWS[1], x0:x1]
+    if roi.size == 0:
+        return []
+    m = ((roi.max(axis=2) < NAME_DARK_THR) * 255).astype(np.uint8)
+    m = cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_RECT, (15, 1)))
+    n, _, st, _ = cv2.connectedComponentsWithStats(m, 8)
+    out = [x0 + x + w / 2.0 for x, _y, w, _h, a in st[1:] if a > NAME_MIN_AREA and w >= NAME_MIN_W]
+    return sorted(out)
+
+
 def fit_bounds(centers: list[float], outer: tuple[float, float]):
     """Least-squares b_1..b_4 from b_{k-1}+b_k = 2 c_k with b_0, b_5 fixed."""
     b0, b5 = outer
@@ -85,6 +101,10 @@ def fit_bounds(centers: list[float], outer: tuple[float, float]):
 def side_geometry(canon: np.ndarray, side: str) -> SideGeometry:
     b0, b5 = NOMINAL_OUTER[side]
     cs = name_centers(canon, int(b0), int(b5))
+    if len(cs) != 5:
+        alt = name_centers_dark(canon, int(b0), int(b5))
+        if len(alt) == 5:
+            cs = alt
     if len(cs) != 5:
         return SideGeometry(side, False, f"expected 5 name plates, found {len(cs)}", cs)
     bounds, rms = fit_bounds(cs, (b0, b5))
